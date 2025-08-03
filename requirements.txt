@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+python-dotenv
+openai
+python-magic
+langgraph
+langchain-community
+langchain-openai
+langchain-groq
+langchain-huggingface
+pydantic
